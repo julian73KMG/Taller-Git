@@ -1,3 +1,5 @@
 # titulo: Taller git
-**nombre**: jmendez
- 
+
+**Nombre**: jmendez
+
+**Carrera:** ing. electrónica
